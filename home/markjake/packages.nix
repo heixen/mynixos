@@ -27,5 +27,7 @@
 
     yazi
     cliamp
+    foliate
+    microsoft-edge
   ];
 }

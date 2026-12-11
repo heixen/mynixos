@@ -10,7 +10,7 @@
   };
 
   services.udisks2.enable = true;
-  services.tailscale.enable = true;
+  # services.tailscale.enable = true;
 
   services.jellyfin = {
     enable = true;

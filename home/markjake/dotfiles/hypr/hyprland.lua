@@ -43,6 +43,11 @@ hl.window_rule({
     float = true,
 })
 
+hl.window_rule({
+    match = { class = "zen-twilight" },
+    opacity = 0.88,
+})
+
 -- Layer Rules
 hl.layer_rule({
     match = { namespace = "fuzzel" },
@@ -60,7 +65,7 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("hyprlauncher")) -- assuming this is your $menu
 -- hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("fuzzel drun"))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
-hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("noctalia msg session lock"))
 
 -- More binds (I kept most of yours)
 hl.bind(mainMod .. " + G", hl.dsp.window.fullscreen())
@@ -140,10 +145,22 @@ hl.config({
     decoration = {
         rounding = 12,
         blur = {
+            -- enabled = true,
+            -- size = 10,
+            -- passes = 3,
+            -- ignore_opacity = false,
+
             enabled = true,
-            size = 10,
+            size = 8,
             passes = 3,
             ignore_opacity = false,
+            new_optimizations = true,
+            xray = false,
+            noise = 0.02,
+            contrast = 0.9,
+            brightness = 0.85,
+            popups = true,
+            popups_ignorealpha = 0.2
         },
         shadow = {
             range = 4,
