@@ -2,6 +2,10 @@
 
 Flake-based NixOS + Home Manager configuration.
 
+<div align="center">
+  <img src="nixos.png" alt="mynixos banner" width="100%" />
+</div>
+
 ## Layout
 
 ```
